@@ -66,3 +66,6 @@ export const SESSIONS: Session[] = [
 
 export const PRICE = 89;
 export const SLOTS = ["09:30", "11:00", "16:30", "18:00", "20:00"];
+
+/** Floating contact button. Phone in international format, digits only. */
+export const WHATSAPP = { phone: "972558829348", text: "היי נויה, הגעתי מהאתר של 21ofcups ואשמח לשמוע עוד" };

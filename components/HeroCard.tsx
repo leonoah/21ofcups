@@ -12,9 +12,14 @@ export function HeroCard() {
   const [open, setOpen] = useState(false);
   const today = ready ? cardFor(s, dateKey()) : null;
   return (
-    <div className="hero-card">
+    <section className="card-band">
+      <img src="/art/plum.jpg" alt="" loading="lazy" />
       <FlipCard card={today?.card ?? null} open={open} onOpen={() => setOpen(true)} />
-      <p aria-live="polite">{open && today ? <>{today.message} <Link href="/daily-card">לפירוש המלא</Link></> : "הקלף של היום מחכה. לחיצה תהפוך אותו."}</p>
-    </div>
+      <div aria-live="polite">
+        <h2>{open && today ? today.message : "הקלף של היום מחכה לך"}</h2>
+        <p>{open && today ? today.card.question : "נשימה אחת, ואז לחיצה על הקלף תהפוך אותו."}</p>
+        {open && <Link className="btn light" href="/daily-card">לפירוש המלא</Link>}
+      </div>
+    </section>
   );
 }

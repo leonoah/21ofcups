@@ -17,17 +17,16 @@ export default function Landing() {
   return (
     <main id="main" className="landing">
       <section className="hero">
-        <img className="hero-bg" src="/art/plum.jpg" alt="" fetchPriority="high" />
-        <h1 className="hero-mark"><Wordmark /></h1>
-        <div className="hero-body">
-          <div className="hero-copy">
-            <p className="hero-line">מרחב אחד<br />לחזור אלייך, כל יום</p>
-            <p>קלף בבוקר, תרגול קצר, מחשבה לכתוב עליה ונשים לדבר איתן. בקצב שלך ובדרך שלך.</p>
-            <div className="row"><Link className="btn light" href="/join">הצטרפות למרחב</Link><EnterDemoButton className="btn ghost-light">הצצה פנימה</EnterDemoButton></div>
-          </div>
-          <HeroCard />
+        <img className="hero-photo" src="/art/hero.jpg" alt="קערה טיבטית וקלפי טארוט על בד פשתן, באור רך" fetchPriority="high" />
+        <div className="hero-copy">
+          <h1 className="hero-mark"><Wordmark /></h1>
+          <p className="hero-line">מרחב אחד<br />לחזור אלייך, כל יום</p>
+          <p>קלף בבוקר, תרגול קצר, מחשבה לכתוב עליה ונשים לדבר איתן. בקצב שלך ובדרך שלך.</p>
+          <div className="row"><Link className="btn light" href="/join">הצטרפות למרחב</Link><EnterDemoButton className="btn ghost-light">הצצה פנימה</EnterDemoButton></div>
         </div>
       </section>
+
+      <HeroCard />
 
       <section id="worlds" className="mosaic" aria-label="ארבעת העולמות">
         <div className="tile paper intro"><h2>ארבעה עולמות,<br />חוויה אחת</h2><p>לא עוד ספריית סרטונים. מקום שחוזרים אליו, כי בכל יום צריך משהו אחר.</p></div>

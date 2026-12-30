@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import "@fontsource/bellefair";
 import "@fontsource-variable/assistant";
 import "./globals.css";
+import { WhatsApp } from "@/components/WhatsApp";
 import { Footer, Header, TabBar } from "@/components/ui";
 
 export const metadata: Metadata = {
@@ -21,6 +22,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         {children}
         <Footer />
         <TabBar />
+        <WhatsApp />
       </body>
     </html>
   );
